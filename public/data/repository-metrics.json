@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T09:48:10.703Z",
+  "generatedAt": "2026-11-30T10:59:31.176Z",
   "source": {
     "note": "Dados gerados por script CI para evitar limite de rate no cliente",
     "tokenConfigured": true
@@ -12,7 +12,7 @@
       "forks": 0,
       "openIssues": 0,
       "watchers": 0,
-      "lastUpdatedAt": "2026-11-28T09:45:36Z"
+      "lastUpdatedAt": "2026-11-29T09:48:12Z"
     },
     {
       "owner": "DataCrash",
@@ -21,7 +21,7 @@
       "forks": 0,
       "openIssues": 0,
       "watchers": 0,
-      "lastUpdatedAt": "2026-11-28T10:00:23Z"
+      "lastUpdatedAt": "2026-11-29T10:02:15Z"
     },
     {
       "owner": "DataCrash",
@@ -30,7 +30,7 @@
       "forks": 0,
       "openIssues": 0,
       "watchers": 0,
-      "lastUpdatedAt": "2026-11-28T19:53:09Z"
+      "lastUpdatedAt": "2026-11-29T20:20:34Z"
     }
   ]
 }
